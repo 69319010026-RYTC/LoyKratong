@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Loy Krathong Festival 3D | ประเพณีลอยกระทงริมแม่น้ำเจ้าพระยา</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪷</text></svg>" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="error-banner" style="display:none; position:fixed; top:10px; left:10px; right:10px; z-index:999999; background:rgba(180,0,0,0.9); color:#fff; padding:16px; border-radius:8px; font-family:monospace; font-size:14px; white-space:pre-wrap; max-height:50vh; overflow:auto;"></div>
+    <script>
+      window.addEventListener('error', function(e) {
+        var b = document.getElementById('error-banner');
+        if (b) {
+          b.style.display = 'block';
+          b.textContent += '\n[ERROR] ' + (e.message || e.error) + ' at ' + e.filename + ':' + e.lineno;
+        }
+      });
+      window.addEventListener('unhandledrejection', function(e) {
+        var b = document.getElementById('error-banner');
+        if (b) {
+          b.style.display = 'block';
+          b.textContent += '\n[UNHANDLED REJECTION] ' + (e.reason && e.reason.stack ? e.reason.stack : e.reason);
+        }
+      });
+    </script>
+    <canvas id="renderCanvas"></canvas>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
